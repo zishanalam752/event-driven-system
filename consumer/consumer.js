@@ -18,7 +18,6 @@ async function startConsumer() {
       const data = JSON.parse(message.value.toString());
 
       console.log("Processing event:", data);
-any
       // Simulate processing logic
       await processEvent(data);
     },
